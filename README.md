@@ -14,6 +14,10 @@ multichannel panning.
 > Note: project files from 3D Audio Producer v3.0.0 or earlier will not load
 > in the current version.
 
+![Conceptual spatial-audio soundstage with two mono sources, a listener and an effect zone](docs/figures/spatial-soundstage.svg)
+
+Read the stage from the listener’s position: a mono source can move through the scene, while stereo material plays as a background track. The figure is an editorial schematic of the editor’s sound model, not a screenshot or recording.
+
 ## Features
 
 - Place and move **sound producers** and the **listener** in 3D (camera
