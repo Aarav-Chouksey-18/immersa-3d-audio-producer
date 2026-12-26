@@ -170,3 +170,17 @@ shipped without license files were removed.
 
 The project itself is under the **BSD 3-Clause** license — see `LICENSE`
 (© 2019, Pablo Antonio Camacho Jr.).
+
+## Project pictures
+
+![Project view](docs/showcase/project-view.png)
+
+Archived editor views from the bundled upstream 3D Audio Producer v3.0.0 manual. Credited historical UI, not a screenshot of the current build.
+
+![Effect zone scenes](docs/showcase/effect-zone-scenes.png)
+
+L is the listener; S is the sound source. Eligibility alone does not guarantee that an effect slot binds successfully. Provenance: Illustrated cross-sections based on effects-manager.cpp, ApplyEffectZoneBasedOnListenerPosition, in the upstream-derived fork. Illustrates initial binding only; assumes initialized zone, available source and no prior effect. No audio generated.
+
+![Producer dialog](docs/showcase/producer-dialog.png)
+
+An archived software view, not a new-build screenshot or an audio output measurement. Provenance: Crop of the producer creation dialog on page 7 of the bundled upstream 3D Audio Producer manual v3.0.0 (Pablo Antonio Camacho Jr.). Interpreter captions identify fields. Preserve upstream attribution.
